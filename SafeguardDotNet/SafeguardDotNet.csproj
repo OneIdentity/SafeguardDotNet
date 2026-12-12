@@ -65,7 +65,7 @@ Bug Fixes:
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="10.0.13" />
     <PackageReference Include="Serilog" Version="4.3.0" />
-    <PackageReference Include="System.Text.Json" Version="10.0.13" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
   <Target Name="SignAssemblies" AfterTargets="PostBuildEvent">
